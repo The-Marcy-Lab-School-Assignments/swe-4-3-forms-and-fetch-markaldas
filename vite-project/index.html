@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>vite-project</title>
+</head>
+
+<body>
+  <form id="formButton">
+    <h2>Capture Pokemon</h2>
+    <div>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name">
+    </div>
+
+    <div>
+      <label for="types">Types</label>
+      <input type="text" id="types" name="types">
+    </div>
+
+    <div>
+      <label for="favorite">Favorite</label>
+      <input type="checkbox" id="favorite" name="favorite" value="favorite">
+    </div>
+    <div>
+      <button>Capture</button>
+    </div>
+
+  </form>
+  <div id="app">
+    <p id="error"></p>
+    <p id="success"></p>
+    <h2>Discover Pokemon</h2>
+    <button type="button" id="discover-button">Find New Pokemon</button>
+    <ul id="discovered-list"></ul>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
